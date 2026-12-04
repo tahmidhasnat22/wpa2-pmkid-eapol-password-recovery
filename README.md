@@ -6,7 +6,7 @@ An individual ethical hacking assignment: using the PMKID/EAPOL capture techniqu
 >
 > **Authorisation and scope:** All testing in this report was carried out against **my own home Wi-Fi router**, from a Kali Linux VM I control. No other person's network, device or data was touched at any point.
 >
-> **Redaction notice:** This write-up documents a real, working attack against a live home network. Before publishing, I removed the real network name (SSID), the router's real MAC address (BSSID), the recovered password, and the personal details (a name and a place name) that were used to build the wordlist, from both the screenshots and the text below. Every screenshot that originally showed one of these has been blacked out at that spot; nothing else in the images was changed. The real Wi-Fi password was changed after this report was written.
+> **Redaction notice:** This write-up documents a real, working attack against a live home network. Before publishing, I removed the real network name (SSID), the router's real MAC address (BSSID), the recovered password, and the personal details (a name and a place name) that were used to build the wordlist, from both the screenshots and the text below. Every screenshot that originally showed one of these has been blacked out at that spot; nothing else in the images was changed.
 
 ---
 
